@@ -1,5 +1,5 @@
 import { test } from "@playwright/test";
-import { InterceptionFlow } from "../page-objects/InterceptionFlow.ts";
+import { InterceptionFlow } from "../page-objects/interceptionFlow.ts";
 
 test.describe("Flow 4", () => {
   test("interception", async ({ page }) => {
